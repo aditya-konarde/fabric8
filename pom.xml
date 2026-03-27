@@ -120,7 +120,7 @@
         <felix-scr-plugin.version>1.21.0</felix-scr-plugin.version>
         <guava.version>19.0</guava.version>
         <httpclient.version>4.3.3</httpclient.version>
-        <jackson2.version>2.7.4</jackson2.version>
+        <jackson2.version>2.18.6</jackson2.version>
         <jar.plugin.version>2.6</jar.plugin.version>
         <javax.cdi-api.version>1.2</javax.cdi-api.version>
         <javax.el-version>2.2.5</javax.el-version>
@@ -149,7 +149,7 @@
         <osgi.version>4.3.1</osgi.version>
         <osgi-compendium.version>4.3.1</osgi-compendium.version>
         <pax.url.version>2.5.1</pax.url.version>
-        <plexus-utils.version>3.0.22</plexus-utils.version>
+        <plexus-utils.version>4.0.3</plexus-utils.version>
         <phantomjsdriver.version>1.2.0</phantomjsdriver.version>
         <reflections.version>0.9.10</reflections.version>
         <selenium.version>2.53.1</selenium.version>
